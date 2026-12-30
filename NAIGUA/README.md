@@ -1,6 +1,6 @@
 # NAIGUA 🐸🧪
 
-> NAIGUA 是我自己做的 [@nai-gua-cpu](https://github.com/nai-gua-cpu) 的形象桌宠。桌宠图片为 AI 生成素材，按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议共享（署名、禁止商用、相同方式共享）；原始奶蛙角色版权归原权利人所有。
+> NAIGUA 为自创 [@nai-gua-cpu](https://github.com/nai-gua-cpu) 的形象桌宠。桌宠图片为 AI 生成素材，按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议共享（署名、禁止商用、相同方式共享）。
 
 ![NAIGUA Preview](preview.png)
 
