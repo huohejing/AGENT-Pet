@@ -1,6 +1,6 @@
 # NAIGUA 🐸🧪
 
-> 本桌宠基于 [@nai-gua-cpu](https://github.com/nai-gua-cpu) 的形象制作（仅供个人非商用）。
+> NAIGUA 是我自己做的 [@nai-gua-cpu](https://github.com/nai-gua-cpu) 的形象桌宠（基于 GPL-3.0 协议开源，个人非商用）。
 
 ![NAIGUA Preview](preview.png)
 
