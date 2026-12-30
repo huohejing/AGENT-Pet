@@ -28,4 +28,7 @@ Use the transparent `pet.png`, per-state `.gif` animations, or `spritesheet.webp
 
 ---
 
-*License: [GNU General Public License v3.0 (GPL-3.0)](LICENSE).*
+## License & Disclaimer（协议与声明）
+- **Code / Scripts**: [GNU General Public License v3.0 (GPL-3.0)](LICENSE)
+- **Pet Images & Sprites**: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名-非商业性使用-相同方式共享，仅供个人学习与娱乐，**禁止商用**）
+- **Disclaimer**: 桌宠图片素材为个人使用 AI 生成的二次创作/衍生素材，原始角色形象版权归原权利人所有，本仓库不主张原角色版权；如涉及侵权请联系删除。
