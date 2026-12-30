@@ -28,4 +28,4 @@ Use the transparent `pet.png`, per-state `.gif` animations, or `spritesheet.webp
 
 ---
 
-*License: Personal & Non-Commercial Use Only.*
+*License: [GNU General Public License v3.0 (GPL-3.0)](LICENSE).*
